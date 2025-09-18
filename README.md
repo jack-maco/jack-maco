@@ -1,4 +1,4 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Jack.
+![](https://raw.githubusercontent.com/jack-maco/jack-maco/master/your_cool_intro.gif)
 
 Cloud Security Engineer
 --------------------------
@@ -7,26 +7,26 @@ Security nerd, focused primarily on cloud system hardening and automation.
 
 ### Languages
 
-![Python](https://img.shields.io/badge/-Python-000?&logo=Python)
-![KQL](https://img.shields.io/badge/-KQL-000?&logo=KQL)
-![Powershell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![KQL](https://img.shields.io/badge/-KQL-000?style=for-the-badge&logo=KQL)
+![Powershell](https://img.shields.io/badge/-Powershell-000?style=for-the-badge&logo=Powershell)
 
 
 ### Technologies
 
-![Azure](https://img.shields.io/badge/-Azure-000?&logo=Azure)
-![AWS](https://img.shields.io/badge/-AWS-000?&logo=Amazon-AWS&logoColor=F90)
-![Docker](https://img.shields.io/badge/-Docker-000?&logo=Docker)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-000?&logo=Kubernetes)
-![Linux](https://img.shields.io/badge/-Linux-000?&logo=Linux)
-![Terraform](https://img.shields.io/badge/-Terraform-000?&logo=Terraform)
+![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 
 ### Certifications
 
-![AZ-104](https://img.shields.io/badge/-Azure-000?&logo=Azure)
-![Cloud Certified Penetration Tester](https://img.shields.io/badge/-Infosec_Institute-000?&logo=Infosec_Institute)
+![AZ-104](https://img.shields.io/badge/-Azure:AZ_104-000?style=for-the-badge&logo=Azure)
+![Cloud Certified Penetration Tester](https://img.shields.io/badge/-Infosec_Institute:Cloud_Certified_Penetration_Tester-000?style=for-the-badge&logo=Infosec_Institute)
 
 
 
